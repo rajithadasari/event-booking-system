@@ -1,0 +1,75 @@
+
+/* General page styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+    color: #222;
+}
+
+/* Navigation bar */
+.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Welcome section */
+.hero {
+    background: linear-gradient(135deg, #263b80, #526ee8);
+    color: white;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Events section */
+#events-container {
+    margin-top: 30px;
+}
+
+.event-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.event-card h3 {
+    color: #263b80;
+    margin-bottom: 15px;
+}
+
+.event-card p {
+    color: #555;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #405de6;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #263b80;
+}
+
+/* Mobile screen */
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero {
+        padding: 65px 15px;
+    }
+}
