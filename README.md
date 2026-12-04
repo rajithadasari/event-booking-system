@@ -1,5 +1,7 @@
 # Event Booking System
+## Live Demo
 
+[Open Event Booking System](https://event-booking-system-cfz4.onrender.com)
 ## Project Overview
 
 The Event Booking System is a backend application that allows users to browse events, temporarily reserve seats, confirm bookings, and cancel confirmed reservations.
